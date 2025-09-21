@@ -12,7 +12,7 @@ Hridayam is a non-invasive ultrasound imaging solution designed to improve acces
 - Develops a multi-sensor, low-cost ultrasound imaging pipeline for screening common cardiovascular conditions (e.g., valve issues, reduced ejection fraction, basic structural abnormalities).  
 - Combines multi-sensor hardware, signal processing and AI to enhance image quality and extract diagnostic biomarkers.  
 - Focused on portability, affordability, and deployability in low-resource clinical settings.  
-- Role: Co-researcher / engineer (hardware prototyping, signal processing, and AI model development). :contentReference[oaicite:1]{index=1}
+- Role: Co-researcher / engineer (hardware prototyping, signal processing, and AI model development). 
 
 ---
 
