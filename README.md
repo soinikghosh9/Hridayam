@@ -4,7 +4,7 @@
 
 
 **Short description**  
-Hridayam is a non-invasive ultrasound imaging solution designed to improve accessibility and accuracy in cardiovascular disease detection. The project was a winner at the Smart India Hackathon (SIH 2024). :contentReference[oaicite:0]{index=0}
+Hridayam is a non-invasive ultrasound imaging solution designed to improve accessibility and accuracy in cardiovascular disease detection. The project was a winner at the Smart India Hackathon (SIH 2024).
 
 ---
 
